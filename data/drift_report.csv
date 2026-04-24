@@ -1,0 +1,4 @@
+﻿variable,ks_stat,p_value,drift,n_early,n_late
+price,0.0153,0.686692,NON,4213,4408
+volatility_30d,0.0158,0.647459,NON,4213,4408
+notional_eur,0.0273,0.078203,NON,4213,4408
