@@ -1,0 +1,40 @@
+# Environnements virtuels
+.venv/
+venv/
+env/
+ENV/
+
+# Bytecode Python
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+*.egg-info/
+
+# Logs générés
+*.log
+pipeline_execution.log
+
+# Caches outils
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Systèmes
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Secrets - JAMAIS versionnés
+.env
+*.secret
+tradecleanse_salt.txt
